@@ -1,0 +1,4 @@
+Contact: https://t.me/igor_fedianin
+Expires: 2027-11-28T00:00:00.000Z
+Preferred-Languages: ru, en
+Canonical: https://igor-fedianin.com/.well-known/security.txt
