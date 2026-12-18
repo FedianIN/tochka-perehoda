@@ -8,3 +8,6 @@ WEBSITE COACHING-backup-*/
 # Контекст для Claude, не публикуется
 CLAUDE.md
 PRODUCT.md
+
+# Результат сборки (node scripts/build.mjs)
+dist/
